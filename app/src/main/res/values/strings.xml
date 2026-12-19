@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EditPad Text Editor</string>
+
+    <string name="menu_new">Tab baru</string>
+    <string name="menu_close_tab">Tutup tab</string>
+    <string name="menu_open">Buka…</string>
+    <string name="menu_save">Simpan</string>
+    <string name="menu_save_as">Simpan sebagai…</string>
+    <string name="menu_undo">Urungkan</string>
+    <string name="menu_redo">Ulangi</string>
+    <string name="menu_check">Periksa kode</string>
+    <string name="menu_find">Cari &amp; ganti</string>
+    <string name="menu_language">Bahasa…</string>
+    <string name="menu_wrap">Bungkus baris</string>
+    <string name="menu_theme">Tema…</string>
+    <string name="menu_font_bigger">Perbesar font</string>
+    <string name="menu_font_smaller">Perkecil font</string>
+
+    <string name="untitled">Tanpa judul</string>
+    <string name="status_format">Baris %1$d, Kol %2$d  ·  %3$s  ·  UTF-8</string>
+
+    <string name="panel_output">Output</string>
+    <string name="panel_empty">Tidak ada masalah. Tekan ▶ untuk memeriksa kode.</string>
+    <string name="panel_clear">Bersihkan</string>
+    <string name="chip_error">Error %1$d</string>
+    <string name="chip_warning">Warning %1$d</string>
+    <string name="chip_info">Info %1$d</string>
+    <string name="line_label">Baris %1$d, Kol %2$d</string>
+
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="theme_system">Ikuti sistem</string>
+    <string name="theme_title">Pilih tema</string>
+    <string name="language_title">Pilih bahasa pemrograman</string>
+
+    <string name="find_hint">Cari</string>
+    <string name="replace_hint">Ganti dengan</string>
+    <string name="find_next">Berikutnya</string>
+    <string name="replace_one">Ganti</string>
+    <string name="replace_all">Ganti semua</string>
+    <string name="not_found">Tidak ditemukan</string>
+    <string name="replaced_count">%1$d diganti</string>
+
+    <string name="unsaved_title">Perubahan belum disimpan</string>
+    <string name="unsaved_message">Simpan perubahan sebelum melanjutkan?</string>
+    <string name="unsaved_tabs">Ada tab yang belum disimpan. Keluar tanpa menyimpan?</string>
+    <string name="exit">Keluar</string>
+    <string name="save">Simpan</string>
+    <string name="discard">Buang</string>
+    <string name="cancel">Batal</string>
+    <string name="close">Tutup</string>
+
+    <string name="saved">Tersimpan</string>
+    <string name="save_failed">Gagal menyimpan: %1$s</string>
+    <string name="open_failed">Gagal membuka: %1$s</string>
+    <string name="file_too_large">File terlalu besar (maks 5 MB)</string>
+    <string name="check_done">Pemeriksaan selesai: %1$d error, %2$d warning, %3$d info</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema TERANG -->
+    <color name="primary">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1B1B1F</color>
+
+    <color name="editor_bg">#FFFFFF</color>
+    <color name="editor_fg">#1F2328</color>
+    <color name="editor_cursor_line">#F3F6FB</color>
+    <color name="gutter_bg">#F1F3F6</color>
+    <color name="gutter_fg">#8A9099</color>
+
+    <color name="syn_keyword">#0033B3</color>
+    <color name="syn_type">#00627A</color>
+    <color name="syn_string">#067D17</color>
+    <color name="syn_number">#1750EB</color>
+    <color name="syn_comment">#8C8C8C</color>
+    <color name="syn_annotation">#9E880D</color>
+
+    <color name="panel_bg">#F6F7F9</color>
+    <color name="panel_divider">#D8DCE2</color>
+    <color name="sev_error">#D32F2F</color>
+    <color name="sev_warning">#E08600</color>
+    <color name="sev_info">#1976D2</color>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_undo"
+        android:icon="@drawable/ic_undo"
+        android:title="@string/menu_undo"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_redo"
+        android:icon="@drawable/ic_redo"
+        android:title="@string/menu_redo"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_check"
+        android:icon="@drawable/ic_play"
+        android:title="@string/menu_check"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/action_new"
+        android:title="@string/menu_new"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_close_tab"
+        android:title="@string/menu_close_tab"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_open"
+        android:title="@string/menu_open"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_save"
+        android:title="@string/menu_save"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_save_as"
+        android:title="@string/menu_save_as"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_find"
+        android:title="@string/menu_find"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_language"
+        android:title="@string/menu_language"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_wrap"
+        android:checkable="true"
+        android:title="@string/menu_wrap"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_theme"
+        android:title="@string/menu_theme"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_font_bigger"
+        android:title="@string/menu_font_bigger"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_font_smaller"
+        android:title="@string/menu_font_smaller"
+        app:showAsAction="never" />
+</menu>
